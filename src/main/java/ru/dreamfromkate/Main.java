@@ -2,6 +2,7 @@ package ru.dreamfromkate;
 
 import ru.dreamfromkate.interfase.Shape;
 import ru.dreamfromkate.shape.*;
+import ru.dreamfromkate.utils.GeometryUtils;
 
 public class Main {
     public static void main(String[] args) {
@@ -12,6 +13,15 @@ public class Main {
         printShapeInfo(circle);
         printShapeInfo(rectangle);
         printShapeInfo(triangle);
+
+        if (GeometryUtils.compareByArea(circle, rectangle)<0){
+            System.out.println("Площадь " + rectangle.getClass().getName() + " больше, чем у " + circle.getClass().getName());
+        }else if (GeometryUtils.compareByArea(circle, rectangle)>0){
+            System.out.println("Площадь " + circle.getClass().getName() + " больше, чем у " + rectangle.getClass().getName());
+        } else if (GeometryUtils.compareByArea(circle, rectangle)==0) {
+            System.out.println("Площади " + rectangle.getClass().getName() + " и " + circle.getClass().getName() + " равны");
+        }
+
     }
 
     private static void printShapeInfo(Shape shape) {

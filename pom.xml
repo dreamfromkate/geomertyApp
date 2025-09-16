@@ -17,7 +17,13 @@
     <dependencies>
         <dependency>
             <groupId>ru.dreamfromkate</groupId>
-            <artifactId>geometryLibrary</artifactId>
+            <artifactId>geometry-core</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>ru.dreamfromkate</groupId>
+            <artifactId>geometry-utils</artifactId>
             <version>1.0.0</version>
         </dependency>
     </dependencies>
